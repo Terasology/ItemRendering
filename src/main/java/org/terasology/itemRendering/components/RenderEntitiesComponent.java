@@ -21,6 +21,7 @@ public class RenderEntitiesComponent extends RenderOwnedEntityDetails implements
 
     @Override
     public void copyFrom(RenderEntitiesComponent other) {
+        setRenderDetails(other);
         this.entities.clear();
         for (Map.Entry<String, RenderOwnedEntityDetails> entry : other.entities.entrySet()) {
             RenderOwnedEntityDetails value = entry.getValue();
