@@ -32,7 +32,7 @@ public class RenderOwnedEntityDetails {
     public boolean rotateWithBlock;
 
     public void setRenderDetails(RenderOwnedEntityDetails other) {
-        translate = other.translate;
+        translate.set(other.translate);
         blockSize = other.blockSize;
         itemSize = other.itemSize;
         itemsAreFlat = other.itemsAreFlat;
