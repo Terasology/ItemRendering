@@ -19,6 +19,7 @@ public class RenderInventorySlotsComponent extends RenderOwnedEntityDetails impl
 
     @Override
     public void copyFrom(RenderInventorySlotsComponent other) {
+        setRenderDetails(other);
         this.slots = Lists.newArrayList(other.slots);
     }
 }
